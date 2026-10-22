@@ -1,6 +1,6 @@
 package com.example.studentsaveingsdatabase.enums;
 
-public enum SaveingTypes {
+public enum SavingTypes {
     PERCENT,
     MONEY
 }

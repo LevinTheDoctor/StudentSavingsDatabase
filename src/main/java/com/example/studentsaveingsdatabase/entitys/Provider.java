@@ -12,7 +12,7 @@ import java.util.UUID;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
-public class provider {
+public class Provider {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)

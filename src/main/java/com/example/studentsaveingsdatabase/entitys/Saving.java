@@ -16,7 +16,7 @@ import java.util.UUID;
 @AllArgsConstructor
 @NoArgsConstructor
 @Builder
-public class saving {
+public class Saving {
 
     @Id
     @GeneratedValue(strategy = GenerationType.UUID)

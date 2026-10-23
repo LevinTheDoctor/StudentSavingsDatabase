@@ -4,6 +4,7 @@ import jakarta.persistence.*;
 import lombok.*;
 
 import java.net.URI;
+import java.util.Set;
 import java.util.UUID;
 
 @Entity
@@ -30,6 +31,14 @@ public class Offer {
 
     @Column(name = "offer_image_link", nullable = true,columnDefinition = "TEXT")
     private URI offerImageLink;
+
+    @ManyToMany(fetch = FetchType.LAZY)
+    @JoinTable(
+            name = "offer_category",
+            joinColumns = @JoinColumn(name = "offer_id"),
+            inverseJoinColumns = @JoinColumn(name = "category_id")
+    )
+    private Set<Category> categories;
 
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "brand_id", nullable = false)

@@ -23,6 +23,9 @@ public class Offer {
     @Column(name = "offer_name", nullable = false)
     private String offerName;
 
+    @Column(name = "offer_description", nullable = false,columnDefinition = "TEXT")
+    private String offerDescription;
+
     @Column(name = "offer_link", nullable = false,columnDefinition = "TEXT")
     private URI offerLink;
 

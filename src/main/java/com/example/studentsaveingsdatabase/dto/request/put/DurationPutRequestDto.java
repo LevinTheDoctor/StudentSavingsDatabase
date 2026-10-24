@@ -18,9 +18,9 @@ public class DurationPutRequestDto {
     @NotNull
     private DurationTypes durationType;
 
-    private LocalDate gueltigAb;
+    private LocalDate effectiveAsOf;
 
-    private LocalDate gueltigBis;
+    private LocalDate effectiveUntil;
 
     @NotNull
     private Boolean isActive;

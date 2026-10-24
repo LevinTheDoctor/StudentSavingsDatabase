@@ -16,9 +16,9 @@ import java.time.LocalDate;
 public class DurationPatchRequestDto {
     private DurationTypes durationType;
 
-    private LocalDate gueltigAb;
+    private LocalDate effectiveAsOf;
 
-    private LocalDate gueltigBis;
+    private LocalDate effectiveUntil;
 
     private Boolean isActive;
 }

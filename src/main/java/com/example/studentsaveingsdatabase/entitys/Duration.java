@@ -25,11 +25,11 @@ public class Duration {
     @Enumerated(EnumType.STRING)
     private DurationTypes durationType;
 
-    @Column(name = "gueltig_ab",nullable = true)
-    private LocalDate gueltigAb;
+    @Column(name = "effective_as_od",nullable = true)
+    private LocalDate effectiveAsOf;
 
-    @Column(name = "gueltig_bis",nullable = true)
-    private LocalDate gueltigBis;
+    @Column(name = "effective_until",nullable = true)
+    private LocalDate effectiveUntil;
 
     @Column(name = "is_active",nullable = false)
     @Builder.Default

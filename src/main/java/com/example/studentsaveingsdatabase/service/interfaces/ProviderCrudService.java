@@ -1,9 +1,9 @@
 package com.example.studentsaveingsdatabase.service.interfaces;
 
-import com.example.studentsaveingsdatabase.entitys.Brand;
+import com.example.studentsaveingsdatabase.entitys.Category;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.UUID;
 
-public interface IBrand extends JpaRepository<Brand, UUID> {
+public interface ProviderCrudService extends JpaRepository<Category, UUID> {
 }

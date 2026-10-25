@@ -1,9 +1,9 @@
 package com.example.studentsaveingsdatabase.service.interfaces;
 
-import com.example.studentsaveingsdatabase.entitys.Duration;
+import com.example.studentsaveingsdatabase.entitys.Offer;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import java.util.UUID;
 
-public interface IDuration extends JpaRepository<Duration, UUID> {
+public interface OfferCrudService extends JpaRepository<Offer, UUID> {
 }

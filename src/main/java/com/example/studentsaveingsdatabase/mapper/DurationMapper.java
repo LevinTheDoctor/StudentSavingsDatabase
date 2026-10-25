@@ -4,12 +4,11 @@ import com.example.studentsaveingsdatabase.dto.request.patch.DurationPatchReques
 import com.example.studentsaveingsdatabase.dto.request.post.DurationPostRequestDto;
 import com.example.studentsaveingsdatabase.dto.request.put.DurationPutRequestDto;
 import com.example.studentsaveingsdatabase.dto.response.DurationResponseDto;
-import com.example.studentsaveingsdatabase.entitys.Brand;
 import com.example.studentsaveingsdatabase.entitys.Duration;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")
-public interface IDurationMapper {
+public interface DurationMapper {
     // Response Mapper
     public Duration ResponseDtoToEntity(DurationResponseDto duration);
     public DurationResponseDto EntityToResponse(Duration duration);

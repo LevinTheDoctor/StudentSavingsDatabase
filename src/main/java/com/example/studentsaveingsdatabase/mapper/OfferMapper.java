@@ -8,7 +8,7 @@ import com.example.studentsaveingsdatabase.entitys.Offer;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")
-public interface IOfferMapper {
+public interface OfferMapper {
     // Response Mapper
     public Offer ResponseDtoToEntity(OfferResponseDto offer);
     public OfferResponseDto EntityToOfferResponse(Offer offer);

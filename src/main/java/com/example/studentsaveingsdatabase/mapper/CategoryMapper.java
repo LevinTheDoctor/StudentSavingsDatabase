@@ -1,6 +1,5 @@
 package com.example.studentsaveingsdatabase.mapper;
 
-import ch.qos.logback.core.model.ComponentModel;
 import com.example.studentsaveingsdatabase.dto.request.post.CategoryPostRequestDto;
 import com.example.studentsaveingsdatabase.dto.request.put.CategoryPutRequestDto;
 import com.example.studentsaveingsdatabase.dto.response.CategoryResponseDto;
@@ -8,7 +7,7 @@ import com.example.studentsaveingsdatabase.entitys.Category;
 import org.mapstruct.Mapper;
 
 @Mapper(componentModel = "spring")
-public interface ICategoryMapper {
+public interface CategoryMapper {
     // Respose Mapper
     Category ResponseDtoToEntity(CategoryResponseDto categoryResponseDto);
     CategoryResponseDto EntityToResponse(Category category);

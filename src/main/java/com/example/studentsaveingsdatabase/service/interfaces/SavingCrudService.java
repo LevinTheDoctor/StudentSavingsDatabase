@@ -1,9 +1,11 @@
 package com.example.studentsaveingsdatabase.service.interfaces;
 
-import com.example.studentsaveingsdatabase.entitys.Saving;
-import org.springframework.data.jpa.repository.JpaRepository;
+import com.example.studentsaveingsdatabase.dto.request.patch.SavingPatchRequestDto;
+import com.example.studentsaveingsdatabase.dto.request.post.SavingPostRequestDto;
+import com.example.studentsaveingsdatabase.dto.request.put.SavingPutRequestDto;
+import com.example.studentsaveingsdatabase.dto.response.SavingResponseDto;
 
 import java.util.UUID;
 
-public interface SavingCrudService extends JpaRepository<Saving, UUID> {
+public interface SavingCrudService extends CrudService<SavingPatchRequestDto, SavingPostRequestDto, SavingPutRequestDto, SavingResponseDto,UUID> {
 }
